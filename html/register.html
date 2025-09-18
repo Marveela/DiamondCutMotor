@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="/css/register.css">
+</head>
+<body class="register-body">
+    <div class="header">
+        <img src="/assets/DiamondCut_Logo.png" id="logo" alt="Logo">
+        <div class="hamburger" id="hamburger">&#9776;</div>
+        <div class="header-right" id="navbar">
+            <a href="home.html">Home</a>
+            <a href="cars.html">Cars</a>
+            <a href="showroom.html">Showroom</a>
+            <a href="aboutus.html">About Us</a>
+            <a class="active" href="login.html">Login</a>
+        </div>
+    </div>
+    <div class="title">
+        <h1>DiamondCut Motors</h1>
+        <h4>Experience Luxury In Motion</h4>
+    </div>
+    <div class="register-wrapper">
+        <div class="image-container">
+            <img src="/assets/DiamondCut_Logo.png" class="register-logo">
+        </div>
+        <div class="form-container">
+            <div class="heading-container">
+                <h1>Register</h1>
+            </div>
+            <form action="" class="input-container" id="form">
+                <input type="text" class="input" placeholder="Full Name" id="full-name" required>
+                
+                <input type="email" class="input" placeholder="Email" id="email" required>
+                
+                <input type="text" class="input" placeholder="Phone Number" id="phone-number" required>
+                
+                <input type="password" class="input" placeholder="Password" id="password" required>
+                
+                <input type="password" class="input" placeholder="Confirm Password" id="confirm-password" required>
+                
+                <p class="log" id="error"></p>
+                <button type="submit">Register</button>
+            </form>
+        </div>
+    </div>
+    <script src="/js/login.js" defer></script>
+</body>
+</html>

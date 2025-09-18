@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="/css/login.css">
+</head>
+<body class="login-body">
+    <div class="header">
+        <img src="/assets/DiamondCut_Logo.png" id="logo" alt="Logo">
+        <div class="hamburger" id="hamburger">&#9776;</div>
+        <div class="header-right" id="navbar">
+            <a href="home.html">Home</a>
+            <a href="cars.html">Cars</a>
+            <a href="showroom.html">Showroom</a>
+            <a href="aboutus.html">About Us</a>
+            <a class="active" href="login.html">Login</a>
+        </div>
+    </div>
+    <div class="title">
+        <h1>DiamondCut Motors</h1>
+        <h4>Experience Luxury In Motion</h4>
+    </div>
+    <div class="login-wrapper">
+        <div class="image-container">
+            <img src="/assets/DiamondCut_Logo.png" class="login-logo">
+        </div>
+        <div class="form-container">
+            <div class="heading-container">
+                <h1>Login</h1>
+            </div>
+            <form action="" class="input-container" id="form">
+                <input type="text" class="input" placeholder="Username" id="username">
+                <input type="password" class="input" placeholder="Password" id="password">
+                <p class="log" id="error"></p>
+                <button type="submit">Login</button>
+            </form>
+            <p class="register-link">
+                Don't have an account? <a href="register.html">Register here!</a>
+            </p>
+        </div>
+    </div>
+    <script src="/js/login.js" defer></script>
+</body>
+</html>
